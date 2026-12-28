@@ -4,9 +4,13 @@ A simple, minimal Android launcher designed to keep your home screen clean and y
 
 ## Download
 
-  <a href="https://github.com/0-manbir/minimalauncher/releases/latest/download/minimalauncher.apk">
-    <img src="https://img.shields.io/badge/Download%20Now-Latest%20Release-2ea44f?style=for-the-badge&logo=android&logoColor=white" alt="Download Latest Release">
-  </a>
+<a href="https://github.com/0-manbir/minimalauncher/releases/latest/download/minimalauncher.apk">
+  <img src="https://img.shields.io/badge/Download-2ea44f?style=for-the-badge&logo=android&logoColor=white" alt="Download Latest Release"/>
+</a>
+&nbsp;
+<a href="https://github.com/sponsors/0-manbir">
+  <img src="https://img.shields.io/badge/Sponsor-ea4aaa?style=for-the-badge&logo=githubsponsors&logoColor=white" alt="Sponsor me"/>
+</a>
 
 <hr>
 
