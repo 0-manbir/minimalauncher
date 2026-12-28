@@ -11,6 +11,10 @@ A simple, minimal Android launcher designed to keep your home screen clean and y
 <a href="https://github.com/sponsors/0-manbir">
   <img src="https://img.shields.io/badge/Sponsor-ea4aaa?style=for-the-badge&logo=githubsponsors&logoColor=white" alt="Sponsor me"/>
 </a>
+&nbsp;
+<a href="https://buymeacoffee.com/manbir">
+  <img src="https://img.shields.io/badge/Buy%20Me%20a%20Coffee-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black" alt="Buy Me a Coffee"/>
+</a>
 
 <hr>
 
